@@ -1,0 +1,13 @@
+{
+  "name": "wa-otp-bot",
+  "version": "2.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "whalibmob": "^5.43.3",
+    "socks": "^2.8.3"
+  }
+}
